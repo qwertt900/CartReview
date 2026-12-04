@@ -10,3 +10,4 @@ D:\CartReview\CartReview\Shop\obj\Debug\net8.0\refint\Shop.dll
 D:\CartReview\CartReview\Shop\obj\Debug\net8.0\Shop.pdb
 D:\CartReview\CartReview\Shop\obj\Debug\net8.0\ref\Shop.dll
 D:\CartReview\CartReview\Shop\obj\Debug\net8.0\Shop.csproj.Up2Date
+D:\CartReview\CartReview\Shop\obj\Debug\net8.0\Shop.sourcelink.json
