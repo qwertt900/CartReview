@@ -101,3 +101,4 @@ D:\CartReview\CartReview\Shop.Tests\obj\Debug\net8.0\refint\Shop.Tests.dll
 D:\CartReview\CartReview\Shop.Tests\obj\Debug\net8.0\Shop.Tests.pdb
 D:\CartReview\CartReview\Shop.Tests\obj\Debug\net8.0\Shop.Tests.genruntimeconfig.cache
 D:\CartReview\CartReview\Shop.Tests\obj\Debug\net8.0\ref\Shop.Tests.dll
+D:\CartReview\CartReview\Shop.Tests\obj\Debug\net8.0\Shop.Tests.sourcelink.json

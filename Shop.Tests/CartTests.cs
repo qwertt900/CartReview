@@ -12,4 +12,11 @@ public sealed class CartTests
         cart.Remove(1);
         Assert.Equal(80m, cart.Total);
     }
+    public void Remove(int id)
+    {
+        if (items.Remove(id))
+        {
+            Total = items.Values.Sum();
+        }
+    }
 }
